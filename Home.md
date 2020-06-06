@@ -1,0 +1,15 @@
+# Training
+
+## After 1st year
+
+### [3D Solid Modelling with Python](3DSMwPy)
+
+### Blender
+
+### SciLab
+
+## After 2nd year
+
+## Simulation (OM)
+
+## GIS
