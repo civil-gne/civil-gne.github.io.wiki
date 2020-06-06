@@ -10,6 +10,6 @@
 
 ## After 2nd year
 
-## [Simulation (OM)](OpenModelica)
+### [Simulation (OM)](OpenModelica)
 
-## GIS
+### GIS
