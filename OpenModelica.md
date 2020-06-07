@@ -36,4 +36,12 @@ Install OpenModelica-
 1.14.0
 Software Installation – Linux (requires internet connection)
 Go to https://openmodelica.org/index.php/download/down load-Linux and follow the instructions.
+## first program tried in OM
+class Assignment
+  Real x(start = 5, unit = "m");
+  parameter Real a(unit = "m/s2") = 1 "Acceleration";
+equation
+  /* Equations */
+  der(x) = -a*x;
+end Assignment;
 
