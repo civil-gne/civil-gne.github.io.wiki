@@ -1,8 +1,10 @@
 # About
 OpenModelica is
 
-An open-source modeling and simulation environment
-Object-oriented, multi-domain modeling language for complex systems
+An open-source modeling and simulation environment.
+
+Object-oriented, multi-domain modeling language for complex systems.
+
 Intended for both industrial and academic purposes
 
 ## Pre-requisite
