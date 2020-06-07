@@ -7,7 +7,9 @@ Intended for both industrial and academic purposes
 
 ## Pre-requisite
 Basics Physics
+
 Basic Algebra
+
 Engineering Mathematics
 
 
