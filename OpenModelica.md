@@ -6,8 +6,10 @@ Object-oriented, multi-domain modeling language for complex systems
 Intended for both industrial and academic purposes
 
 ## Pre-requisite
+Basics Physics
+Basic Algebra
+Engineering Mathematics
 
-...
 
 # OpenModelica
 
