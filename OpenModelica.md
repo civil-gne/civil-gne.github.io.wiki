@@ -9,14 +9,25 @@ Intended for both industrial and academic purposes
 
 ...
 
-# FreeCAD
+# OpenModelica
 
-Why FreeCDA
+Why OpenModelica?
+It is completely free of cost and free to use and distribute.It has excellent solvers.
+It is an equation oriented environment.
+It has a brilliant capability to solve Ordinary Differential Equations.
 
-## Obtaining FreeCAD
+## Obtaining OpenModelica 
+www.openmodelica.org 
+## Obtaining Modelica Association 
+www.modelica.org
 
-Download instruction
 
-## Creating 1st Model in FreeCAD
+## Download instruction
+Software Installation - Windows
+Start the software installation 
+Install OpenModelica-
+1.16.0 nightly build Download or from the USB Stick (takes about 20min)
+1.14.0
+Software Installation – Linux (requires internet connection)
+Go to https://openmodelica.org/index.php/download/down load-Linux and follow the instructions.
 
-Fun of creating 3D solid ...
