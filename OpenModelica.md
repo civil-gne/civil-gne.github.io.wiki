@@ -37,4 +37,3 @@ Install OpenModelica-
 Software Installation – Linux (requires internet connection)
 Go to https://openmodelica.org/index.php/download/down load-Linux and follow the instructions.
 
-## First tried Programme
