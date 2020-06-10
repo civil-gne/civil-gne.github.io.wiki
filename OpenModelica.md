@@ -44,4 +44,23 @@ equation
   /* Equations */
   der(x) = -a*x;
 end Assignment;
+# Why modeling and simulation?
+ Increase understanding of complex systems
+• Design and optimization
+• Virtual prototyping
+• Verification
+# What is system?
+* A system is an object or collection of objects whose properties we want to study
+* Natural and artificial systems
+* Reasons to study: curiosity, to build it
+# Examples of Complex Systems
+Robotics
+• Automotive
+• Aircrafts
+• Satellites
+• Biomechanics
+• Power plants
+• Hardware-in-the-loop, real-time simulation
+
+
 
