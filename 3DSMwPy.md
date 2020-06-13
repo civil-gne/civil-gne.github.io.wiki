@@ -27,3 +27,7 @@ FreeCAD's focus is to allow you to make high-precision 3D models, to keep tight 
 The workbench you will start using in FreeCAD depends on the type of job you need to do: If you are going to work on mechanical models, or more generally any small-scale objects, you'll probably want to try the PartDesign Workbench. If you will work in 2D, then switch to the Draft Workbench, or the Sketcher Workbench if you need constraints. If you want to do `Building Information Modelling` (BIM), launch the BIM or Arch Workbench.
 
 You can switch workbenches at any time, and also customise your favorite workbench to add tools from other workbenches.
+
+[https://youtu.be/6UUNBPat3PQ](https://youtu.be/6UUNBPat3PQ)
+
+![https://youtu.be/6UUNBPat3PQ](https://youtu.be/6UUNBPat3PQ)
