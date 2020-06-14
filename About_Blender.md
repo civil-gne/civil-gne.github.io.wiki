@@ -6,6 +6,7 @@ To build a free and open-source complete 3D creation pipeline for artists and sm
 
 The Blender Foundation (2002) is an independent public benefit organization. Its spin-off corporation Blender Institute (2007) hosts the foundation’s offices and currently employs 15 people who work on the Blender software and creative projects to validate and test Blender in production environments. These organizations support the community of contributors on blender.org. That is where Blender is being made.
 
+![Blender](https://civil-gne.github.io/blender_funding_2019_01_28-1280x720.png)
 ## The License
 
 Blender is Free Software. You are free to use Blender for any purpose, including commercially or for education. This freedom is being defined by Blender’s GNU General Public License (GPL).
