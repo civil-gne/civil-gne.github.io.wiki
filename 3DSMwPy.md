@@ -11,5 +11,3 @@ General computer use and Internet exposure, willing to learn.
 [Python](Python)
 
 [https://youtu.be/6UUNBPat3PQ](https://youtu.be/6UUNBPat3PQ)
-
-![https://youtu.be/6UUNBPat3PQ](https://youtu.be/6UUNBPat3PQ)
