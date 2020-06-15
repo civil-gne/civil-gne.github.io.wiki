@@ -1,47 +1,48 @@
-PYTHON
+## PYTHON
+
 Programming is an art
 
-What is PYTHON ?
-It is the fastest growing programming language.
-In terms of:
-No. of developers.
-No. of libraries.
-No. of companies using it.
-Areas of implementation.
+## What is PYTHON ?
 
-Python is used to perform numerical analysis and to create beautiful graphics.
+It is the fastest growing programming language in terms of:
 
-PYTHON is  .. 
+1. No. of developers.
+1. No. of libraries.
+1. No. of companies using it.
+1. Areas of implementation.
 
+Python is used to perform:
 
+1. Numerical analysis and
+1. to create beautiful graphics.
 
+PYTHON is:
 
+1. Interpreted
+1. Object oriented
+1. High-level language
+1. It is also called a General Purpose Language.
+1. and much more.
 
+## Application
 
+1. Machine Language
+1. GUI
+1. Software Development
+1. Web Development
 
-Interpreted
-Object oriented
-High-level language
-It is also called a General Purpose Language.
+## Why was Python created ? 
 
-
-
-and many more….
-
-
-Machine Language
-GUI
-Software Development
-Web Development
-
-Why was Python created ? 
 Python is not a new language. It was created by Guido van Rossum in 1989 and released in 1991.
 
-“My original motivation for creating Python was the perceived need for a higher level language during working in the Amoeba Operating System.
-	I realized that the development of system administrator utilities in C was taking too long. Moreover, doing these things in the Bourne shell would not work for a couple of reasons.
-So, there was a need for a language that would bridge the gap between C and the shell”
-													
--Guido van Rossum
+> My original motivation for creating Python was the perceived need for a higher level language during working in the Amoeba Operating System.
+>
+> I realised that the development of system administrator utilities in C was taking too long. Moreover, doing these things in the Bourne shell would not work for a couple of reasons.
+>
+> So, there was a need for a language that would bridge the gap between C and the shell
+>
+> -Guido van Rossum`
+
 Named it so because he was a big fan of British comedy movie “Monty Python’s Flying Circus”.
 
 Java created in 1995, but python became popular after advancement in AI(artificial intelligence) and ML(machine learning). So researchers go for easy language available i.e.python
