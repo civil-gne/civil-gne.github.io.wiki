@@ -37,6 +37,8 @@ Install OpenModelica-
 Software Installation – Linux (requires internet connection)
 Go to https://openmodelica.org/index.php/download/down load-Linux and follow the instructions.
 ## first program tried in OM
+
+```c
 class Assignment
   Real x(start = 5, unit = "m");
   parameter Real a(unit = "m/s2") = 1 "Acceleration";
@@ -44,11 +46,13 @@ equation
   /* Equations */
   der(x) = -a*x;
 end Assignment;
+```
+
 # Why modeling and simulation?
  Increase understanding of complex systems
-• Design and optimization
-• Virtual prototyping
-• Verification
+* Design and optimization
+* Virtual prototyping
+* Verification
 # What is system?
 * A system is an object or collection of objects whose properties we want to study
 * Natural and artificial systems
