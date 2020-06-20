@@ -1,1 +1,1 @@
-## [Communication Skills](Communication_Skills)
+## [Communication Skills](Communication-Skills)
