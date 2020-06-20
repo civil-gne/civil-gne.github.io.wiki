@@ -4,7 +4,7 @@
 
 ### [3D Solid Modelling with Python](3DSMwPy)
 
-### [Blender](About_Blender)
+### [Blender](About-Blender)
 
 ### SciLab
 
