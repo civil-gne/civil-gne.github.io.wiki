@@ -54,13 +54,15 @@ end Assignment;
 * Natural and artificial systems
 * Reasons to study: curiosity, to build it
 # Examples of Complex Systems
-Robotics
-• Automotive
-• Aircrafts
-• Satellites
-• Biomechanics
-• Power plants
-• Hardware-in-the-loop, real-time simulation
+
+* [Activation Energy](Activation-Energy)
+* Robotics
+* Automotive
+* Aircrafts
+* Satellites
+* Biomechanics
+* Power plants
+* Hardware-in-the-loop, real-time simulation
 
 
 
