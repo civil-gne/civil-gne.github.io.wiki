@@ -2,7 +2,7 @@
 
 ## After 1st year
 
-### [3D Solid Modelling with Python](3DSMwPy)
+### [3D Solid Modelling with Python](3D-Solid-Modeling-with-Python)
 
 ### [Blender](About-Blender)
 
