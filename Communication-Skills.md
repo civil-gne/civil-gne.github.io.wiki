@@ -1,5 +1,5 @@
 Lesson / Notes about Communication skills
 
-## [Guidelines for forum interaction](Forum_Guidelines)
+## [Guidelines for forum interaction](Forum-Guidelines)
 
-## [Case Studies](Case_Studies)
+## [Case Studies](Case-Studies)
