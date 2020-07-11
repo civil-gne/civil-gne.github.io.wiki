@@ -14,4 +14,6 @@ General computer use and Internet exposure, willing to learn.
 
 [Python](Python)
 
+[Macro](Macro)
+
 [Videos](Videos)
