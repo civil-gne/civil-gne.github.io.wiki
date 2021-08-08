@@ -4,7 +4,7 @@
 
 # importing essential module
 import FreeCAD
-# As we are goin g to use cone from part workbench, so import Part,
+# As we are going to use cone from part workbench, so import Part,
 import Part
 
 # A nickname for a longer name "FreeCAD.ActiveDocument"
